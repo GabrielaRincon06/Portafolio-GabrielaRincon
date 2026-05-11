@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Web - Maria Gabriela</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Smooch+Sans:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-info">
+            <h1 class="header-nombre">Maria Gabriela Rincon Leon</h1>
+            <p class="header-profesion">Ingeniera Mecatrónica | Programadora | Gestión de Proyectos</p>
+        </div>
+        <nav class="nav">
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section id="sobre-mi" class="seccion">
+        <h2 class="titulo-seccion">Sobre mí</h2>
+        <div class="sobre-mi-contenedor">
+            <!-- foto de perfil con iniciales como placeholder -->
+            <div class="foto-perfil">
+                <img src="./fotogaby.png" alt="Foto de Maria Gabriela" class="foto-img">
+                <p class="iniciales">MG</p>
+            </div>
+            <!-- descripcion y habilidades -->
+            <div class="sobre-mi-texto">
+                <p>Soy Ingeniera Mecatrónica apasionada por la tecnología y el desarrollo de software.
+                Me especializo en automatización, programación y gestión de proyectos tecnológicos.</p>
+                <p>Me gusta combinar el mundo del hardware con el software para crear soluciones completas.</p>
+                <!-- habilidades como etiquetas -->
+                <div class="habilidades-tags">
+                    <span class="tag">Liderazgo</span>
+                    <span class="tag">Scrum</span>
+                    <span class="tag">Automatización</span>
+                    <span class="tag">Trabajo en equipo</span>
+                    <span class="tag">Resolución de problemas</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- seccion proyectos con tarjetas usando flexbox -->
+    <section id="proyectos" class="seccion seccion-oscura">
+        <h2 class="titulo-seccion">Proyectos</h2>
+        <!-- flex-wrap para que las tarjetas se acomoden solas -->
+        <div class="proyectos-grid">
+
+            <div class="card-proyecto">
+                <div class="card-imagen img1">
+                    <span class="categoria">Robótica</span>
+                </div>
+                <div class="card-cuerpo">
+                    <h3>Brazo Robótico</h3>
+                    <p>Diseño y construcción de brazo robótico de 6 grados de libertad para ensamblaje industrial.</p>
+                    <div class="tecnologias">
+                        <span class="tech">Arduino</span>
+                        <span class="tech">Matlab</span>
+                        <span class="tech">Python</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-proyecto">
+                <div class="card-imagen img2">
+                    <span class="categoria">Web</span>
+                </div>
+                <div class="card-cuerpo">
+                    <h3>Sistema de Inventarios</h3>
+                    <p>Plataforma web para control de inventarios con reportes automáticos para pequeñas empresas.</p>
+                    <div class="tecnologias">
+                        <span class="tech">Python</span>
+                        <span class="tech">HTML/CSS</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-proyecto">
+                <div class="card-imagen img3">
+                    <span class="categoria">IoT</span>
+                </div>
+                <div class="card-cuerpo">
+                    <h3>Sensores IoT Agricola</h3>
+                    <p>Red de sensores para monitorear humedad y temperatura del suelo con visualización en tiempo real.</p>
+                    <div class="tecnologias">
+                        <span class="tech">Sensores</span>
+                        <span class="tech">Python</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-proyecto">
+                <div class="card-imagen img4">
+                    <span class="categoria">Gestión</span>
+                </div>
+                <div class="card-cuerpo">
+                    <h3>Optimización de Producción</h3>
+                    <p>Diseño de maquinas con Solidworks, reduciendo un 35% los tiempos de ciclo.</p>
+                    <div class="tecnologias">
+                        <span class="tech">SolidWorks</span>
+                        <span class="tech">Excel</span>
+                        <span class="tech">Scada </span> </span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="habilidades" class="seccion">
+        <h2 class="titulo-seccion">Habilidades</h2>
+        <div class="habilidades-contenedor">
+
+            <div class="skill">
+                <div class="skill-info">
+                    <span>HTML</span>
+                    <span>90%</span>
+                </div>
+                <div class="barra-fondo">
+                    <div class="barra-progreso barra-90"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-info">
+                    <span>CSS</span>
+                    <span>85%</span>
+                </div>
+                <div class="barra-fondo">
+                    <div class="barra-progreso barra-85"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-info">
+                    <span>Python</span>
+                    <span>88%</span>
+                </div>
+                <div class="barra-fondo">
+                    <div class="barra-progreso barra-88"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-info">
+                    <span>Diseño de Máquinas</span>
+                    <span>92%</span>
+                </div>
+                <div class="barra-fondo">
+                    <div class="barra-progreso barra-92"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- formulario de contacto -->
+    <section id="contacto" class="seccion seccion-oscura">
+        <h2 class="titulo-seccion">Contacto</h2>
+        <div class="contacto-contenedor">
+            <div class="contacto-info">
+                <p>📧 mgrl27061@gmail.com</p>
+                <p>📍 Colombia</p>
+                <p>💼 Disponible para proyectos</p>
+            </div>
+            <form class="formulario">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" placeholder="Tu nombre" class="input">
+
+                <label for="correo">Correo</label>
+                <input type="email" id="correo" placeholder="Escribe tu email" class="input">
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" placeholder="Escribe tu mensaje..." class="input textarea"></textarea>
+
+                <button type="submit" class="boton">Enviar mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- pie de pagina con redes sociales -->
+    <footer class="footer">
+        <div class="redes">
+            <a href="https://github.com/GabrielaRincon06" class="red-social">GitHub</a>
+            <a href="mailto:mgrl27061@gmail.com" class="red-social">Email</a>
+        </div>
+        <p>© 2025 Maria Gabriela Rincon Leon - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>

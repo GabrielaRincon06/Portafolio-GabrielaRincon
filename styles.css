@@ -1,0 +1,487 @@
+/* variables de colores y fuentes */
+:root {
+    --morado-oscuro: rgb(83, 27, 68);
+    --morado-medio: rgb(176, 144, 175);
+    --morado-claro: rgb(206, 168, 182);
+    --fondo-claro: blanchedalmond;
+    --fondo-oscuro: rgb(191, 169, 142);
+    --fondo-card: rgba(176, 144, 175, 0.7);
+    --texto-oscuro: rgb(50, 20, 45);
+}
+ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body {
+    font-family: 'Smooch Sans', 'Courier New', Courier, monospace;
+    background-color: var(--fondo-claro);
+    color: var(--texto-oscuro);
+    line-height: 1.6;
+}
+ 
+/* ---- HEADER ---- */
+.header {
+    background: linear-gradient(75deg, var(--morado-oscuro), var(--morado-claro));
+    padding: 40px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+ 
+/* linear-gradient hace un degradado, los grados indican la dirección */
+.header-nombre {
+    font-family: 'Bebas Neue', 'Courier New', monospace;
+    font-size: 48px;
+    color: var(--fondo-claro);
+    /* background clip para el texto con degradado como en los ejercicios */
+    background: linear-gradient(75deg, white, var(--morado-claro));
+    -webkit-background-clip: text;
+    color: transparent;
+}
+ 
+.header-profesion {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 16px;
+    margin-top: 6px;
+}
+ 
+/* navegacion horizontal con flexbox */
+.nav {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+ 
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 8px 18px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    transition: all 0.3s ease;
+}
+ 
+/* hover en los links del nav */
+.nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-color: white;
+}
+ 
+/* ---- SECCIONES ---- */
+.seccion {
+    padding: 60px 50px;
+}
+ 
+/* seccion con fondo diferente */
+.seccion-oscura {
+    background-color: var(--fondo-oscuro);
+}
+ 
+.titulo-seccion {
+    font-family: 'Bebas Neue', monospace;
+    font-size: 42px;
+    background: linear-gradient(75deg, var(--morado-oscuro), var(--morado-medio));
+    -webkit-background-clip: text;
+    color: transparent;
+    margin-bottom: 40px;
+    text-align: center;
+}
+ 
+/* ---- SOBRE MI ---- */
+/* flex para poner foto y texto lado a lado */
+.sobre-mi-contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+ 
+/* foto de perfil como circulo con iniciales */
+.foto-perfil {
+    background-color: var(--fondo-card);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgb(90, 40, 100);
+    width: 180px;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid var(--morado-oscuro);
+    flex-shrink: 0;
+    position: relative;  /* para que la imagen se posicione dentro */
+    overflow: hidden;    /* recorta lo que sobresalga */
+}
+
+.foto-img {
+    position: absolute;  /* se apila encima de las iniciales */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   /* llena el espacio sin deformar la foto */
+}
+ 
+.iniciales {
+    font-family: 'Bebas Neue', monospace;
+    font-size: 64px;
+    color: var(--morado-oscuro);
+}
+ 
+.sobre-mi-texto {
+    max-width: 500px;
+}
+ 
+.sobre-mi-texto p {
+    font-size: 17px;
+    margin-bottom: 14px;
+    color: var(--texto-oscuro);
+}
+ 
+/* etiquetas de habilidades */
+.habilidades-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+}
+ 
+.tag {
+    background-color: var(--fondo-card);
+    color: var(--morado-oscuro);
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid var(--morado-oscuro);
+    transition: all 0.3s ease;
+}
+ 
+.tag:hover {
+    background-color: var(--morado-oscuro);
+    color: var(--fondo-claro);
+}
+ 
+/* ---- PROYECTOS ---- */
+/* flex-wrap para que se acomoden en varias filas automaticamente */
+.proyectos-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: flex-start;
+    gap: 30px;
+}
+ 
+.card-proyecto {
+    background-color: var(--fondo-card);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgb(90, 40, 100);
+    width: 100%;
+    max-width: 400px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+ 
+/* hover en las tarjetas de proyectos */
+.card-proyecto:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(83, 27, 68, 0.6);
+}
+ 
+/* imagen de la tarjeta con color de fondo */
+.card-imagen {
+    height: 160px;
+    display: flex;
+    align-items: flex-end;
+    padding: 12px;
+}
+ 
+/* cada tarjeta tiene color diferente */
+.img1 { background-color: rgb(100, 50, 120); }
+.img2 { background-color: rgb(40, 80, 130); }
+.img3 { background-color: rgb(30, 100, 70); }
+.img4 { background-color: rgb(120, 60, 20); }
+ 
+.categoria {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+}
+ 
+.card-cuerpo {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+ 
+.card-cuerpo h3 {
+    font-size: 20px;
+    color: var(--morado-oscuro);
+}
+ 
+.card-cuerpo p {
+    font-size: 15px;
+    color: var(--texto-oscuro);
+}
+ 
+/* tecnologias usadas en cada proyecto */
+.tecnologias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 6px;
+}
+ 
+.tech {
+    background-color: rgba(83, 27, 68, 0.12);
+    color: var(--morado-oscuro);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 5px;
+    border: 1px solid rgba(83, 27, 68, 0.3);
+}
+ 
+/* ---- HABILIDADES ---- */
+/* columna unica centrada */
+.habilidades-contenedor {
+    max-width: 650px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+ 
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--morado-oscuro);
+}
+ 
+/* fondo gris de la barra */
+.barra-fondo {
+    background-color: rgba(83, 27, 68, 0.15);
+    border-radius: 999px;
+    height: 12px;
+    overflow: hidden;
+}
+ 
+/* relleno de la barra - solo css, el width indica el porcentaje */
+.barra-progreso {
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(75deg, var(--morado-oscuro), var(--morado-claro));
+    box-shadow: 0 4px 6px -1px rgba(83, 27, 68, 0.5);
+}
+ 
+/* cada barra tiene su propio ancho */
+.barra-90 { width: 90%; }
+.barra-85 { width: 85%; }
+.barra-88 { width: 88%; }
+.barra-92 { width: 92%; }
+ 
+/* ---- CONTACTO ---- */
+/* flex para poner info y formulario lado a lado */
+.contacto-contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+ 
+.contacto-info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    font-size: 18px;
+}
+ 
+.contacto-info p {
+    color: var(--texto-oscuro);
+}
+ 
+/* formulario visual */
+.formulario {
+    background-color: var(--fondo-card);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgb(90, 40, 100);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+    max-width: 420px;
+}
+ 
+.formulario label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--morado-oscuro);
+}
+ 
+.input {
+    font-family: 'Smooch Sans', 'Courier New', monospace;
+    background-color: var(--fondo-claro);
+    border: 1.5px solid var(--morado-medio);
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 15px;
+    color: var(--texto-oscuro);
+    outline: none;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+ 
+/* pseudoclase focus en el formulario - se activa cuando se hace click en el input */
+.input:focus {
+    border-color: var(--morado-oscuro);
+    box-shadow: 0 0 0 3px rgba(83, 27, 68, 0.15);
+}
+ 
+.textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+ 
+/* boton estilizado con hover */
+.boton {
+    background: linear-gradient(75deg, var(--morado-oscuro), var(--morado-medio));
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 20px;
+    font-family: 'Smooch Sans', monospace;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 6px;
+}
+ 
+.boton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(83, 27, 68, 0.4);
+    background: linear-gradient(75deg, rgb(110, 40, 90), var(--morado-claro));
+}
+ 
+/* ---- FOOTER ---- */
+.footer {
+    background: linear-gradient(75deg, var(--morado-oscuro), var(--morado-medio));
+    padding: 30px 50px;
+    text-align: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+ 
+.redes {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+ 
+/* links de redes sociales */
+.red-social {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 8px 20px;
+    border-radius: 20px;
+    border: 1.5px solid rgba(255, 255, 255, 0.5);
+    transition: all 0.3s ease;
+}
+ 
+.red-social:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-color: white;
+}
+ 
+.footer p {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.75);
+}
+ 
+/* ---- MEDIA QUERIES para que sea responsive ---- */
+ 
+/* tablet - menos de 768px */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 24px;
+    }
+ 
+    .header-nombre {
+        font-size: 36px;
+    }
+ 
+    .nav {
+        justify-content: center;
+    }
+ 
+    .seccion {
+        padding: 40px 24px;
+    }
+ 
+    .sobre-mi-contenedor {
+        flex-direction: column;
+        text-align: center;
+    }
+ 
+    .habilidades-tags {
+        justify-content: center;
+    }
+ 
+    .contacto-contenedor {
+        flex-direction: column;
+        align-items: center;
+    }
+ 
+    .contacto-info {
+        text-align: center;
+    }
+}
+ 
+/* celular - menos de 480px */
+@media (max-width: 480px) {
+    .header-nombre {
+        font-size: 28px;
+    }
+ 
+    .titulo-seccion {
+        font-size: 32px;
+    }
+ 
+    .card-proyecto {
+        max-width: 100%;
+    }
+ 
+    .formulario {
+        padding: 24px 16px;
+    }
+ 
+    .footer {
+        padding: 24px 16px;
+    }
+}
+ 
